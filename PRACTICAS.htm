@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ficha de Contacto</title>
+
+<style>
+    body {
+        background-color: #eaf4ff;
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 30px;
+    }
+
+    .contenedor {
+        background-color: white;
+        width: 380px;
+        margin: auto;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px #b5d4f0;
+        text-align: center;
+    }
+
+    h1 {
+        color: #123c69;
+    }
+
+    .descripcion {
+        color: #6685a5;
+        margin-bottom: 25px;
+    }
+
+    .producto {
+        background-color: #f1f7ff;
+        padding: 12px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .producto img {
+        width: 200px;
+        height: 200px;
+        object-fit: contain;
+        background-color: white;
+        border-radius: 8px;
+    }
+
+    .producto input {
+        width: 100%;
+        padding: 10px;
+        border:none;
+        border-radius: 7px;
+        outline: none;
+    }
+
+    .producto input:focus {
+        border-color: #1769aa;
+    }
+
+    button {
+        background-color: #1769aa;
+        color: white;
+        border: none;
+        padding: 12px;
+        width: 100%;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        margin-top: 12px;
+    }
+
+    button:hover {
+        background-color: #123c69;
+    }
+
+    .total {
+        margin-top: 20px;
+        padding: 15px;
+        background-color: #e3f1ff;
+        border-radius: 10px;
+        color: #123c69;
+    }
+
+
+
+        input {
+        width: 90px;
+        padding: 8px;
+        border: none;
+        border-radius: 5px;
+        text-align: center;
+        color: #123c69;
+    }
+
+    #comprar {
+        display: none;
+        background-color: #123c69;
+    }
+
+    #comprar:hover {
+        background-color: #0b2948;
+    }
+
+    #res {
+        color: #1769aa;
+        font-size: 14px;
+    }
+</style>
+
+</head>
+<body>
+<div>
+    
+
+    <div class="producto">
+        <img src="img/lala.jpg">
+        <p>LECHE LALA 1lt</p>
+        <input type="number" placeholder="Precio producto 1" id="n1">
+    </div>
+
+    <div class="producto">
+        <img src="img/coca.jpg">
+        <p>COCA-COLA 600ml</p>
+        <input type="number" placeholder="Precio producto 2" id="n2">
+    </div>
+
+    <div class="producto">
+        <img src="img/sabri.jpg">
+       <p>SABRITAS ORIGINALES 45g</p>
+        <input type="number" placeholder="Precio producto 3" id="n3">
+    </div>
+
+    <div class="producto">
+        <img src="img/torti.jpg" >
+        <p>1kg TORTILLA</p>
+        <input type="number" placeholder="Precio producto 4" id="n4">
+    </div>
+
+    <div class="producto">
+        <img src="img/bimbo.jpg">
+        <p>PAQUETE CHICO BIMBO</p>
+        <input type="number" placeholder="Precio producto 5" id="n5">
+    </div>
+
+    <div class="producto">
+        <img src="img/huevo.webp">
+        <p>1kg HUEVO SAN JUAN</p>
+        <input type="number" placeholder="Precio producto 6" id="n6">
+    </div>
+    <button id="pagar">Pagar</button>
+    <br>
+    <label for="total">TU CARRITO ACUMULA LA CANTIDAD DE $ </label>
+    <input type="number" id="total" readonly disabled>
+
+    <br>
+    <button id="comprar">Comprar</button>
+
+    <script>
+        const inputTotal = document.getElementById('total');
+        const btnComprar = document.getElementById('comprar');
+
+        document.getElementById('pagar').addEventListener('click', () => {
+            const n1 = Number(document.getElementById('n1').value);
+            const n2 = Number(document.getElementById('n2').value);
+            const n3 = Number(document.getElementById('n3').value);
+            const n4 = Number(document.getElementById('n4').value);
+            const n5 = Number(document.getElementById('n5').value);
+            const n6 = Number(document.getElementById('n6').value);
+
+            const resultado = n1 + n2 + n3 + n4 + n5 + n6;
+
+            document.getElementById('total').value = resultado;
+            document.getElementById('comprar').style.display = 'inline-block';
+        });
+
+        btnComprar.addEventListener('click', () => {
+            const totalIngresado = inputTotal.value;
+
+            if (totalIngresado.trim() === "" || Number(totalIngresado) <= 0) {
+                document.getElementById("res").textContent = "El total a pagar debe ser mayor a 0";
+                return;
+            }
+
+            localStorage.setItem('totalGuardado', totalIngresado);
+            window.location.href = 'VARIABLEDEPASO.html';
+        });
+    </script>
+</div>
+</body>
+</html>
