@@ -12,47 +12,167 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.gstatic.com" />
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+
+<style>
+    body {
+        background-color: #eaf4ff;
+        font-family: arial;
+        color: #123c69;
+    }
+
+    .navbar {
+        background-color: white;
+        padding: 12px;
+
+    }
+
+    .navbar-item {
+        color: #123c69;
+        font-weight: bold;
+    }
+
+ 
+
+    .hero {
+        background-color: #dceeff;
+        border-radius: 15px;
+        margin: 25px;
+    }
+
+    .hero .title {
+        color: #123c69;
+        font-size: 35px;
+    }
+
+    .hero .subtitle {
+        color: #6685a5;
+    }
+
+    .featured {
+        margin-top: 35px;
+    }
+
+    .featured .subtitle {
+        color: #123c69;
+        font-weight: bold;
+    }
+
+    .producto-card {
+        background-color: white;
+        padding: 15px;
+        border-radius: 12px;
+        transition: 0.3s;
+        height: 100%;
+    }
+
+  
+
+    .producto-card img {
+        object-fit: contain;
+        background-color: white;
+    }
+
+    .producto-card .subtitle {
+        margin-top: 12px;
+        color: #123c69;
+        font-size: 17px;
+    }
+
+    .tag {
+        background-color: #dceeff;
+        color: #1769aa;
+    }
+
+    .category {
+        background-color: white;
+        padding: 25px;
+        border-radius: 12px;
+        height: 100%;
+    }
+
+    .category .title {
+        color: #123c69;
+    }
+
+    .category li {
+        color: #52718e;
+        margin-bottom: 12px;
+    }
+
+    .category-more {
+        color: #1769aa;
+        cursor: pointer;
+    }
+
+    .footer {
+        background-color: #123c69;
+        color: white;
+
+    }
+
+   
+        .hero {
+            margin: 10px;
+        }
+
+        .hero .title {
+            font-size: 27px;
+        }
+
+        .producto-card {
+            margin-bottom: 10px;
+        }
+    
+</style>
 </head>
 
-<body bgcolor="#D7F0F5">
-  <nav class="navbar" role="navigation" aria-label="main navigation">
+</head>
+
+
+<nav class="navbar" role="navigation">
+
     <div class="container">
-      <div class="navbar-brand">
-        <a class="navbar-item" href="https://bulma.io">
-          <img src="img/tienda.jpg" width="50" height="50" />
-        </a>
 
-        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-          <span aria-hidden="true"></span>
-        </a>
-      </div>
-
-      <div id="navbarBasicExample" class="navbar-menu">
-        <div class="navbar-end">
-          <a class="navbar-item">  </a>
-          <a class="navbar-item">  </a>
-          <a class="navbar-item">  </a>
+        <div class="navbar-brand">
+            <a class="navbar-item">
+                <img src="img/tienda.jpg" width="50" height="50">
+                <strong></strong>
+            </a>
         </div>
-      </div>
+
+        <div class="navbar-menu is-active">
+            <div class="navbar-end">
+
+         
+
+            </div>
+        </div>
+
     </div>
-  </nav>
-  <section class="hero is-medium">
+</nav>
+
+
+<section class="hero is-medium">
+
     <div class="hero-body has-text-centered">
-      <h1 class="title is-2">productos en venta</h1>
-      <div id="hero-input-group" class="field has-addons has-addons-centered">
-        <div class="control">
-          <input class="input is-medium" type="text" placeholder="Search..." />
-        </div>
-        <div class="control">
-          <a class="button is-medium is-primary">
-            <i class="fas fa-search"></i>
-          </a>
-        </div>
-      </div>
+
+        <h1 class="title is-2">
+            TIENDA DE ABARROTES
+        </h1>
+
+        <p class="subtitle">
+           
+        </p>
+
+        <a href="file:///C:/Users/HP/Desktop/tienda/PRACTICAS.htm"
+        class="button is-link is-medium">
+            COMPRAR
+        </a>
+
     </div>
-  </section>
+
+</section>
+
   <div class="container is-max-desktop">
     <section class="featured">
       <div class="level">
@@ -78,8 +198,8 @@
           </div>
         </div>
       </div>
-      <div class="columns">
-        <div class="column is-3">
+   <div class="columns is-multiline">
+        <div class="column is-4">
           <article>
             <figure class="image is-5by3">
               <img src="img/coca.jpg" />
@@ -88,7 +208,7 @@
             <span class="tag is-rounded">224 piezas</span>
           </article>
         </div>
-        <div class="column is-3">
+        <div class="column is-4">
           <article>
             <figure class="image is-5by3">
               <img src="img/lala.jpg" />
@@ -97,7 +217,7 @@
             <span class="tag is-rounded"> 52 piezas</span>
           </article>
         </div>
-        <div class="column is-3">
+        <div class="column is-4">
           <article>
             <figure class="image is-5by3">
               <img src="img/sabri.jpg" />
@@ -105,8 +225,26 @@
             <h2 class="subtitle">sabritas originales 45g</h2>
             <span class="tag is-rounded"> 202 piezas</span>
           </article>
+        </div><br>
+              <div class="column is-4">
+          <article>
+            <figure class="image is-5by3">
+              <img src="img/huevo.webp" />
+            </figure>
+            <h2 class="subtitle">huevo san juan</h2>
+            <span class="tag is-rounded"> 50 kg</span>
+          </article>
         </div>
-        <div class="column is-3">
+                <div class="column is-4">
+          <article>
+            <figure class="image is-5by3">
+              <img src="img/bimbo.jpg" />
+            </figure>
+            <h2 class="subtitle">paquete chico pan bimbo blanco</h2>
+            <span class="tag is-rounded"> 42 piezas</span>
+          </article>
+        </div>
+        <div class="column is-4">
           <article>
             <figure class="image is-5by3">
               <img src="img/torti.jpg" />
@@ -225,28 +363,22 @@
               </li>
             </ul>
             <h3 class="category-more">mas <i class="fas fa-arrow-right icon-padding-left"></i></h3>
-            <br>
-            <br>
-            <br>
+            
           </div>
         </div>
       </div>
     </section>
   </div>
-  <footer class="footer">
-    <div class="container">
-      <div class="content has-text-centered">
-        <div class="links">
+  
+<footer class="footer">
+    <div class="content has-text-centered">
 
-        
-        <p>
-          <a href="https://bulma.io">
-            <img src="https://bulma.io/assets/images/made-with-bulma.png" alt="Made with Bulma" width="128" height="24">
-          </a>
-        </p>
-      </div>
+        <h2 class="title is-4 has-text-white">
+            Tienda de Abarrotes
+        </h2>
     </div>
-  </footer>
+</footer>
+
   <script>
     // Hamburger menu functionality
     document.addEventListener('DOMContentLoaded', () => {

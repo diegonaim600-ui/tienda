@@ -7,89 +7,98 @@
 
     <style>
         body {
-            background-color: #88B4BA;
-            font-family: georgia;
-            font-size: 20px;
-
+            background-color: #eaf4ff;
+            font-family: arial;
+            font-size: 18px;
+            margin: 0;
+            padding: 20px;
         }
 
         h1 {
             text-align: center;
-            color:#1C4247 ;
+            color: #123c69;
+            font-size: 35px;
+            margin-top: 20px;
         }
 
         .menu {
-            position: absolute;
-            left: 50px;
-            top: 120px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 30px auto;
         }
 
-        button { 
-            display: block;
-    align-content: center;
-    background-color: #123B65;
-    color: white;
-    padding: 12px 28px;
-    border: 2px solid #123B65;
-    border-radius: 8px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.3s;
-}
+        button {
+            background-color: #1769aa;
+            color: white;
+            padding: 12px 28px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
 
-button:hover {
-    background-color: #80C9F0;
-    color: #082B4C;
-    border-color: #80C9F0;
-    transform: translateY(-3px);
-}
-
+        button:hover {
+            background-color: #123c69;
+            transform: translateY(-3px);
+        }
 
         .imagenes {
-            position: relative;
-            left: 250px;
-            top: 110px;
             width: 800px;
-            height: 500px;
-            border: 2px solid #123B65;
-            border-radius: 10px;
+            height: 420px;
+            margin: 35px auto;
+            border: 3px solid #b5d4f0;
+            border-radius: 15px;
             overflow: hidden;
+            box-shadow: 0 5px 20px #b5d4f0;
         }
 
         .imagenes img {
             width: 100%;
             height: 100%;
+            object-fit: cover;
         }
 
+        .texto {
+            text-align: center;
+            color: #6685a5;
+            margin-top: 10px;
+        }
     </style>
 </head>
 
 <body>
-<table>
-    <th>
-   <h1>Tienda de Abarrotes</h1>
-</th>
-   <td> <div class="menu"></td>
-<th>
-       <td> <a href="file:///C:/Users/HP/Desktop/tienda/producto.htm">
-            <button>productos</button></a></td></th>
-<th>
-       <td> <a href="file:///C:/Users/HP/Desktop/tienda/ubicacion.html">
-            <button>ubicacion</button></a></td></th>
-<th>
-        <td><a href="file:///C:/Users/HP/Desktop/tienda/contacto.html">
-             <button>contacto</button></a></td>
-</table>
+
+    <h1>Tienda de Abarrotes</h1>
+
+    <div class="menu">
+
+        <a href="file:///C:/Users/HP/Desktop/tienda/producto.htm">
+            <button>Productos</button>
+        </a>
+
+        <a href="file:///C:/Users/HP/Desktop/tienda/ubicacion.html">
+            <button>Ubicación</button>
+        </a>
+
+        <a href="file:///C:/Users/HP/Desktop/tienda/contacto.html">
+            <button>Contacto</button>
+        </a>
+
+        <a href="file:///C:/Users/HP/Desktop/tienda/PRACTICAS.htm">
+            <button>Comprar</button>
+        </a>
+
     </div>
 
     <div class="imagenes">
-<marquee>
-        <img src="img/t1.jpg">
-        <img src="img/t2.jpg">
-        <img src="img/t3.jpg">
-        <img src="img/t4.jpg">
-</marquee>
+        <img src="img/t1.jpg" alt="Tienda de abarrotes">
     </div>
+
+    <p class="texto">
+        Todo lo que necesitas, en un solo lugar.
+    </p>
 
 </body>
 </html>

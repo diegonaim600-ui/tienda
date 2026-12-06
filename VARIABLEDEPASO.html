@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Resumen de Compra</title>
+
+<style>
+    body {
+        background-color: #eaf4ff;
+        font-family: arial, serif;
+        margin: 0;
+        padding: 30px;
+        color: #123c69;
+    }
+
+    .contenedor {
+        background-color: white;
+        width: 400px;
+        margin: 100px auto;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 5px 20px #b5d4f0;
+        text-align: center;
+    }
+
+    h2 {
+        color: #123c69;
+        font-size: 28px;
+    }
+
+    p {
+        color: #6685a5;
+        font-size: 16px;
+    }
+
+    .resultado {
+        background-color: #e3f1ff;
+        color: #123c69;
+        padding: 20px;
+        border-radius: 10px;
+        font-size: 25px;
+        font-weight: bold;
+        margin: 20px 0;
+    }
+
+    a {
+        display: inline-block;
+        background-color: #1769aa;
+        color: white;
+        text-decoration: none;
+        padding: 12px 28px;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+    a:hover {
+        background-color: #123c69;
+        transform: translateY(-3px);
+    }
+</style>
+
+</head>
+<body>
+
+    <h2>Variable Recibida</h2>
+
+    <p>El total a pagar que pasaste desde la página anterior es:</p>
+    <p class="resultado" id="textoRecibido">Esperando datos...</p>
+
+    <a href="PRACTICAS.htm">Volver</a>
+
+    <script>
+        const contenedorTexto = document.getElementById('textoRecibido');
+        const totalRecuperado = localStorage.getItem('totalGuardado');
+
+        if (totalRecuperado) {
+            contenedorTexto.textContent = `$ ${totalRecuperado}`;
+        } else {
+            contenedorTexto.textContent = "[No se registro compra]";
+        }
+    </script>
+
+</body>
+</html>
